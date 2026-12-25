@@ -1,0 +1,19 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+
+# Логи, временные файлы и экспорты сессий
+logs/
+exports/
+*.tmp
+*.log
+
+# Локальные переопределения (если появятся)
+calibration.json

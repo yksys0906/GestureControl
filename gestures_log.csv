@@ -1,0 +1,6 @@
+timestamp,scenario_id,scenario_title,profile,camera_index,duration_sec,actions_count,status
+2026-12-25 14:10:05,sign_words_db,Переводчик жестов (35+ слов),default,0,42.5,6,stopped
+2026-12-25 14:12:30,mouse,Мышь пальцем,low_light,0,118.2,24,stopped
+2026-12-25 14:16:00,powerpoint,Управление PowerPoint,presentation,0,310.0,15,stopped
+2026-12-25 14:22:10,media,Медиа / Браузер,default,0,76.4,9,stopped
+2026-12-25 14:25:40,reader,Чтение PDF,default,0,194.8,19,stopped

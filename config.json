@@ -1,0 +1,61 @@
+{
+  "app": {
+    "title": "Gesture Scenarios",
+    "geometry": "1020x640",
+    "min_size": [
+      860,
+      560
+    ],
+    "theme_mode": "light",
+    "default_scenario": "sign_words_db",
+    "active_profile": "default"
+  },
+  "camera": {
+    "index": 0,
+    "backend": "CAP_DSHOW",
+    "flip_horizontal": true,
+    "max_num_hands": 1,
+    "min_detection_confidence": 0.6,
+    "min_tracking_confidence": 0.6,
+    "show_landmarks": true
+  },
+  "scenarios": {
+    "sign_words_db": {
+      "db_path": "help.json"
+    },
+    "mouse": {
+      "smoothing": 0.22,
+      "margin": 0.14,
+      "click_threshold": 0.055,
+      "click_cooldown": 0.45
+    },
+    "powerpoint": {
+      "history_len": 10,
+      "swipe_threshold": 0.2,
+      "cooldown": 1.0,
+      "max_hold_time": 3.0,
+      "smoothing": 0.24,
+      "margin": 0.14,
+      "click_threshold": 0.055,
+      "click_cooldown": 0.45,
+      "palm_exit_hold": 0.25,
+      "pyautogui_pause": 0.02
+    },
+    "media": {
+      "cooldown": 0.8
+    },
+    "reader": {
+      "history_len": 10,
+      "swipe_threshold": 0.2,
+      "cooldown": 0.9,
+      "zoom_cooldown": 0.5,
+      "pinch_max_dist": 0.095,
+      "zoom_delta_threshold": 0.022,
+      "zoom_scroll_step": 240,
+      "find_cooldown": 1.2
+    }
+  },
+  "hotkeys": {
+    "stop_key": 27
+  }
+}

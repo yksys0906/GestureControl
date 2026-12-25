@@ -1,0 +1,7 @@
+customtkinter>=5.2.0
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+pyautogui>=0.9.54
+Pillow>=10.0.0
+PyYAML>=6.0.1
+pywin32>=306; sys_platform == "win32"

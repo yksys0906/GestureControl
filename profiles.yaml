@@ -1,0 +1,33 @@
+# Профили чувствительности для разных условий съёмки
+default:
+  description: "Стандартный режим для обычного освещения"
+  camera:
+    min_detection_confidence: 0.60
+    min_tracking_confidence: 0.60
+  mouse:
+    smoothing: 0.22
+  powerpoint:
+    cooldown: 1.00
+    swipe_threshold: 0.20
+
+low_light:
+  description: "Вечер / слабое освещение"
+  camera:
+    min_detection_confidence: 0.50
+    min_tracking_confidence: 0.50
+  mouse:
+    smoothing: 0.30
+  powerpoint:
+    cooldown: 1.25
+    swipe_threshold: 0.22
+
+presentation:
+  description: "Защита от случайных взмахов на выступлении"
+  camera:
+    min_detection_confidence: 0.68
+    min_tracking_confidence: 0.65
+  mouse:
+    smoothing: 0.18
+  powerpoint:
+    cooldown: 1.40
+    swipe_threshold: 0.25
