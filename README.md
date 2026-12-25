@@ -1,4 +1,4 @@
-# Gesture Scenarios
+#GestureControl
 
 Настольное приложение для управления компьютером жестами рук на базе **MediaPipe**, **OpenCV** и **CustomTkinter**.
 
